@@ -1,0 +1,30 @@
+name: Bug
+description: Report behaviour that differs from what the software should do.
+labels: ["bug"]
+type: Bug
+body:
+  - type: textarea
+    id: what-happens
+    attributes:
+      label: What happens
+      description: What the software does now.
+    validations:
+      required: true
+  - type: textarea
+    id: what-should-happen
+    attributes:
+      label: What should happen
+      description: What the software should do instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+      description: The steps that make the behaviour happen.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
