@@ -8,3 +8,10 @@ body:
       label: What needs doing
     validations:
       required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: The checks that show the work is done.
+    validations:
+      required: false
