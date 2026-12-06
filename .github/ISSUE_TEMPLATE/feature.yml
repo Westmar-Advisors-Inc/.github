@@ -1,0 +1,16 @@
+name: Feature
+description: Propose something new for the software to do.
+type: Feature
+body:
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why is this needed
+    validations:
+      required: true
