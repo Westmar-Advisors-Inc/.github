@@ -28,3 +28,10 @@ body:
         3.
     validations:
       required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: One line each. Each line is a check that a test passes or fails. The pull request names the test for each line.
+    validations:
+      required: true

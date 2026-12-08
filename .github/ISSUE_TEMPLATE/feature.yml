@@ -18,6 +18,6 @@ body:
     id: acceptance-criteria
     attributes:
       label: Acceptance criteria
-      description: The checks that show the work is done.
+      description: One line each. Each line is a check that a test passes or fails. The pull request names the test for each line.
     validations:
-      required: false
+      required: true
