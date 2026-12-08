@@ -2,6 +2,24 @@ name: Task
 description: Record a piece of work to be done.
 type: Task
 body:
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Search first
+      description: Search this repository's open and closed issues for the same defect or need before filing.
+      options:
+        - label: I searched the open and closed issues and found none that covers this.
+          required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: expedite holds up a deliverable now; normal is all other work.
+      options:
+        - normal
+        - expedite
+    validations:
+      required: true
   - type: textarea
     id: task
     attributes:
