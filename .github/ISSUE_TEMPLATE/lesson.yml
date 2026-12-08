@@ -1,0 +1,53 @@
+name: Lesson
+description: Record what was learned from a fault, and the control that will stop it recurring.
+type: Task
+body:
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Search first
+      description: Search this repository's open and closed issues for the same defect or need before filing.
+      options:
+        - label: I searched the open and closed issues and found none that covers this.
+          required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: expedite holds up a deliverable now; normal is all other work.
+      options:
+        - normal
+        - expedite
+    validations:
+      required: true
+  - type: textarea
+    id: learned
+    attributes:
+      label: What was learned
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links to the run, issue, pull request or comment that shows the fault.
+    validations:
+      required: true
+  - type: textarea
+    id: owner-words
+    attributes:
+      label: Owner's words
+      description: The owner's direction, with its date and a link to where it is recorded, where there is one.
+  - type: textarea
+    id: affected
+    attributes:
+      label: Repository and process affected
+    validations:
+      required: true
+  - type: textarea
+    id: control
+    attributes:
+      label: Control that will hold it
+      description: The test, check or rule that fails while the fault is present, and when this issue closes.
+    validations:
+      required: true
